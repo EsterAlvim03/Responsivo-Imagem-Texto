@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.cabecalho {
+    display: flex;
+    background-color: gray;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 200px;
+    padding-right: 200px;
+    font-size: large;
+}
+
+.cabecalho a {
+    text-decoration: none;
+    color: white;
+}
+
+
+#boasvindas {
+    color: cornflowerblue;
+    text-align: center;
+    justify-content: center;
+}
+
+.sobre {
+    text-align: center;
+    justify-content: center;
+}
+
+.imagemTech {
+    height: 500px;
+    width: 100%;    
+    justify-content: space-between;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+#titulonote {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.note {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.nomenote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.imgnote {
+    display: flex;
+    height: 500px;
+    width: 500px;
+}
+
+.descNote {
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 390px) {
+    .cabecalho {
+    display: flex;
+    flex-direction: column;
+    }
+
+    .cabecalho a {
+    text-decoration: none;
+    color: white;
+    }
+
+    #boasvindas {
+    color: cornflowerblue;
+    text-align: center;
+    justify-content: center;
+    }
+
+    .imagemTech {
+    height: 200px;
+    width: 100%;    
+    justify-content: space-between;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    }
+
+    #titulonote {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    }
+    
+    .note {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .imgnote {
+    display: flex;
+    height: 250px;
+    width: 100%;
+    }
+
+    .descNote {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+}
